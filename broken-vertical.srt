@@ -1,0 +1,29 @@
+1
+00:00:00,200 --> 00:00:02,400
+This is a really long caption line that will never fit inside the safe box
+
+2
+00:00:02,000 --> 00:00:02,400
+Too fast.
+
+3
+00:00:02,800 --> 00:00:05,600
+One two three
+four five six
+seven eight nine
+
+4
+00:00:05,900 --> 00:00:11,500
+We are going to
+the store to buy a
+lot of things together today
+
+5
+00:00:11,700 --> 00:00:12,600
+This sentence ends with the
+word the
+
+6
+00:00:12,800 --> 00:00:13,600
+Wait
+now
